@@ -1,14 +1,8 @@
 # From https://fill.papermc.io/v3/projects/paper/versions/:VERSION/builds
 {
-  "1.21.11" = {
-    version = "1.21.11-117";
-    objectHash = "3a2848849a7635bdaf45581f07d3d4dee6780761c5db9ad8e24b4654468719ab";
-    sha256 = "sha256-OihIhJp2Nb2vRVgfB9PU3uZ4B2HF25rY4ktGVEaHGas"; # from nix hash convert --to sri --hash-algo sha256
-  };
-
-  "26.1.2" = {
-    version = "26.1.2-72";
-    objectHash = "0555a0b0468a5198d8fb1a16e1f9e95c81a917a2dc8f2e09867b4044742f6401";
-    sha256 = "sha256-BVWgsEaKUZjY+xoW4fnpXIGpF6Lcjy4JhntARHQvZAE=";
+  "26.4.1" = {
+    version = "26.4.1-79";
+    objectHash = "74dcfe8f55c3309e6b3f94d7886b566c3b507b5bae999a242e6a2f73e7a4a7d6";
+    sha256 = "sha256-dNz+j1XDMJ5rP5TXiGtWbDtQe1uumZokLmovc+ekp9Y="; # from nix hash convert --to sri --hash-algo sha256
   };
 }

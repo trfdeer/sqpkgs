@@ -51,7 +51,7 @@ nix build .#papermc
 
 ```nix
 pkgs.sqpkgs.papermcPackages.default
-pkgs.sqpkgs.papermcPackages.papermc_1_21_11
+pkgs.sqpkgs.papermcPackages.papermc_26_4_1
 ```
 
 ---

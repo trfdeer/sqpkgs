@@ -4,9 +4,9 @@
   fetchurl,
 }:
 let
-  version = "2.10.1"; # From https://download.geysermc.org/v2/projects/geyser
-  build = "1177"; # From https://download.geysermc.org/v2/projects/geyser/versions/:version/builds
-  sha256 = "sha256-UqBOIsSHajV7V6kFiMXl4plrfWfF2Rn6yQkaCSNSq8I="; # From ^above^ (spigot) with nix hash convert --to sri --hash-algo sha256
+  version = "2.12.2"; # From https://download.geysermc.org/v2/projects/geyser
+  build = "1345"; # From https://download.geysermc.org/v2/projects/geyser/versions/:version/builds
+  sha256 = "sha256-nZenacF2y7K47M/yLeGzMDn38DybBVabygK5pufPPNg="; # From ^above^ (spigot) with nix hash convert --to sri --hash-algo sha256
 in
 
 stdenvNoCC.mkDerivation {

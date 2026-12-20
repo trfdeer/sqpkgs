@@ -17,11 +17,11 @@
 
 stdenv.mkDerivation {
   pname = "cups-brother-hll2440dw";
-  version = "4.1.0-1";
+  version = "4.1.1-0";
 
   src = fetchurl {
-    url = "https://download.brother.com/welcome/dlf105957/hll2440dwpdrv-4.1.0-1.i386.deb";
-    sha256 = "sha256-OamOWJMVhmrN9ElxMhfqsrirW+ppm3/3YfpnbVrm36c=";
+    url = "https://download.brother.com/welcome/dlf105957/hll2440dwpdrv-4.1.1-0.i386.deb";
+    sha256 = "sha256-qTJImecSVD39DrpXTuCZtqfYKQ5b7P0BJag2YHzw6Dk=";
   };
 
   nativeBuildInputs = [ makeWrapper ];
